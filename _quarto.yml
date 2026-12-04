@@ -128,6 +128,7 @@ website:
             - section: "Biotite"
               contents: 
                   - href: worksheets/introduction_to_biotite.qmd
+                  - href: worksheets/biotite_install.qmd
                   - href: worksheets/biotite_entrez.qmd
                   - href: worksheets/biotite_feature_map.qmd
                   - href: worksheets/biotite_search_multiple.qmd

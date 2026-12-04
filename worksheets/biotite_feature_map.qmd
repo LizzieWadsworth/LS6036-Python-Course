@@ -60,6 +60,21 @@ species = source[0].subfields["ORGANISM"][0]
 print(f"Target Species: {species}")
 ```
 
+::: {.callout-important collapse="true" title="If you get AttributeError - 'tuple' object has no attribute 'subfields'"}
+
+The above code is for the most recent version of biotite (Version 2.0). 
+If you're using an older version of biotite (the university computers have biotite 1.7.1!) we extract the sequences in a slightly different way: 
+
+```{python}
+#| eval: false 
+species = source[0][1]["ORGANISM"][0]
+print(f"Target Species: {species}")
+```
+
+The rest of the code is the same for both versions. 
+
+:::
+
 ### Step 2: Filtering Coding Sequences (CDS) & Genes
 GenBank files contain many annotation types (such as `CDS`, `gene`, `tRNA`, `rRNA`). We can filter specifically for gene features while excluding RNA genes to focus purely on protein-coding regions, and use this to build a map of the genes. 
 

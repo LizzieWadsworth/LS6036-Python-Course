@@ -931,6 +931,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../worksheets/biotite_install.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Install biotite</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../worksheets/biotite_entrez.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Biotite Fetch Genbank from Accession</span></a>
   </div>
@@ -1085,7 +1091,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="callout-body-container callout-body">
 <p>This is the code to <a href="../worksheets/biotite_entrez.html">extract and run the multiple sequence alignment</a> from the previous page.</p>
 <p>Make sure you have this ready as the code on this page follows on from the last one.</p>
-<div id="c369b418" class="cell" data-execution_count="1">
+<div id="d1196f42" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> biotite.database.entrez <span class="im">as</span> entrez</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> biotite.sequence <span class="im">as</span> seq</span>
@@ -1211,7 +1217,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="generate-a-sequence-conservation-logo">Generate a sequence conservation logo</h2>
 <p>Finally, we can choose a section of 15 bases of our alignment to build a sequence profile and plot a sequence logo.</p>
 <p>This is a nice way to highlight the conserved residues against residues where there are polymorphisms.</p>
-<div id="7a73d7f8" class="cell" data-execution_count="2">
+<div id="73af3749" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Sequence profile</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>start <span class="op">=</span> <span class="dv">1</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>end <span class="op">=</span> <span class="dv">15</span></span>

@@ -931,6 +931,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../worksheets/biotite_install.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Install biotite</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../worksheets/biotite_entrez.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Biotite Fetch Genbank from Accession</span></a>
   </div>
@@ -1079,20 +1085,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 <p>To get around this - it assumes the input is <strong>always</strong> treated as a string (or word)</p>
 <p>Try the below example - it doesn’t behave how you might expect!</p>
-<div id="e4d2fdbe" class="cell" data-execution_count="1">
+<div id="b9a63516" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Calculate users age in 10 years</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>user_age <span class="op">=</span> <span class="bu">input</span>(<span class="st">"What is your age? "</span>)</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>double_age <span class="op">=</span> user_age <span class="op">*</span> <span class="dv">2</span></span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Double your age is "</span>, double_age)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>This is the result for a user who is 19 years old:</p>
-<div id="ef8cf75f" class="cell" data-execution_count="2">
+<div id="c51d6d6e" class="cell" data-execution_count="2">
 <div class="cell-output cell-output-stdout">
 <pre><code>Double your age is  1919</code></pre>
 </div>
 </div>
 <p>Now that’s not quite what we want! So we need to <strong>convert</strong> the string (word) to a whole number (integer). To do this, we can use the <code>int()</code> function.</p>
-<div id="7d3dcb84" class="cell" data-execution_count="3">
+<div id="18e37daf" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Calculate users age in 10 years</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>user_age <span class="op">=</span> <span class="bu">input</span>(<span class="st">"What is your age? "</span>)</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Use int() to convert the input to a number</span></span>
@@ -1149,7 +1155,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<div id="ea12e5f3" class="cell" data-execution_count="4">
+<div id="a8660394" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Get user birth year using input()</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>user_birth_year <span class="op">=</span> <span class="bu">input</span>(<span class="st">"What year were you born?"</span>)</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>

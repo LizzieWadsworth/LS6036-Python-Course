@@ -66,7 +66,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
 <link href="../worksheets/biotite_feature_map.html" rel="next">
-<link href="../worksheets/introduction_to_biotite.html" rel="prev">
+<link href="../worksheets/biotite_install.html" rel="prev">
 <link href="..//Logo/LS6036_face.png" rel="icon" type="image/png">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -931,6 +931,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../worksheets/biotite_install.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Install biotite</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../worksheets/biotite_entrez.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">Biotite Fetch Genbank from Accession</span></a>
   </div>
@@ -1089,7 +1095,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="biotite-setup">Biotite Setup</h2>
 <p>You’ll need to use biotite for this section.</p>
 <p>From biotite, we want to import a range of different functions. This include <code>entrez</code> which is used to access the NCBI databases, <code>genbank</code> for dealing with sequence information which is in genbank format, and <code>seq</code> for dealing with sequences.</p>
-<div id="7424fde9" class="cell" data-execution_count="1">
+<div id="d0894361" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> biotite.database.entrez <span class="im">as</span> entrez</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> biotite.sequence <span class="im">as</span> seq</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> biotite.sequence.align <span class="im">as</span> align</span>
@@ -1103,7 +1109,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>The <code>entrez.fetch()</code> function allows us to download records from NCBI databases. The nucleotide database is called <code>nuccore</code>.</p>
 <p>By passing our target accession string (<code>JQ041372.1</code>) to <code>entrez.fetch()</code>, Biotite downloads the record and returns the file.</p>
 <p>The genbank file below contains the sequence and all the annotations - details about the sequence, such as the study it came from and the locations of genetic elements such as genes, tRNAs, rRNAs and other genetic elements like transposable elements.</p>
-<div id="3c58e26b" class="cell" data-execution_count="2">
+<div id="76f373d0" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Define target accession for Staphylococcus cohnii strain 2-8 plasmid pSS-01</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>ACCESSION <span class="op">=</span> <span class="st">"JQ041372.1"</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -2072,8 +2078,8 @@ window._ojs.runtime.interpretFromScriptTags();
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../worksheets/introduction_to_biotite.html" class="pagination-link" aria-label="Biotite - multitool for bioinformatics">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Biotite - multitool for bioinformatics</span>
+      <a href="../worksheets/biotite_install.html" class="pagination-link" aria-label="Install biotite">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Install biotite</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">

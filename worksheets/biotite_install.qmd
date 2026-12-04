@@ -1,0 +1,90 @@
+## Install biotite 
+
+Before we can use the biotite package, we'll need to install it. 
+
+How we do this depends on whether you're using the university computers, your own computer, or Google Colab. 
+
+See below for instructions: 
+
+::: {.panel-tabset group="tools-tabset"}
+
+### University Computer 
+
+The university computers already have biotite installed. 
+
+It's an older version - biotite 1.7.0 instead of 2.0. There's very few differences between the two, but where there is we have highlighted it in the page. 
+
+To check it's installed, you can run the following code:
+
+```{python}
+#| eval: false
+import biotite
+print(biotite.__version__)
+```
+
+### Online Cloud
+
+If working in Google colab, you can install packages using pip. 
+
+_However_ you have to add an `!` before the command (special command for Colab specifically)
+
+In a code cell, run: 
+
+```{python}
+#| eval: false
+!pip install biotite
+import biotite
+print(biotite.__version__)
+```
+
+### Own Device
+
+How you install packages will depend on how you are running your code. I've given an example below, but if you're having any issues then let us know and we can help you with your install. 
+
+If running python on VSCode, type the following into the terminal: 
+
+**On Windows** 
+```{bash}
+python -m pip install biotite
+```
+
+**On MacOS** 
+```{bash}
+python3 -m pip install biotite
+```
+
+This is the preferred way of installing packages. However, if it doesn’t work, you can try the below from inside a python file: 
+
+```{python}
+#| eval: false
+import subprocess
+import sys
+
+try:
+    import biotite
+except ImportError:
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "biotite"])
+    import biotite
+```
+
+**Check installed version**
+
+Once you've done that, you can check your install in a python file with: 
+
+```{python}
+#| eval: false
+import biotite
+print(biotite.__version__)
+```
+
+If the version is 1.7.1, you can also try and upgrade to 2.0 using the following commands: 
+
+**On Windows** 
+```{bash}
+python -m pip install biotite --upgrade
+```
+
+**On MacOS**
+```{bash}
+python3 -m pip install biotite --upgrade
+```
