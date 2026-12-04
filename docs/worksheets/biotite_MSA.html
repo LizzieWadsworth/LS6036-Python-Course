@@ -931,6 +931,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../worksheets/biotite_install.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Install biotite</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../worksheets/biotite_entrez.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Biotite Fetch Genbank from Accession</span></a>
   </div>
@@ -1085,7 +1091,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="callout-body-container callout-body">
 <p>This is the code to <a href="../worksheets/biotite_search_multiple.html">fetch multiple genbank files and extract the protein</a> from the previous page.</p>
 <p>Make sure you have this ready as the code on this page follows on from the last one.</p>
-<div id="c6f7942d" class="cell" data-execution_count="1">
+<div id="383a8c49" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">#&nbsp;Import biotite modules</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> biotite.database.entrez <span class="im">as</span> entrez</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> biotite.sequence <span class="im">as</span> seq</span>
@@ -1186,7 +1192,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="pick-a-selection-of-genes-to-plot">1. Pick a selection of genes to plot</h2>
 <p>We got 13 genes on the last step, if we put them all on a multiple sequence alignment plot it will be too messy.</p>
 <p>In the below example we make a new dictionary with only 6 sequences in.</p>
-<div id="600a5abc" class="cell" data-execution_count="2">
+<div id="c3fd2da2" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Choose 6 genes to plot on multiple sequence alignment</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Make a new dictionary</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>genes_to_plot <span class="op">=</span> {} </span>
@@ -1204,7 +1210,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="use-align_multiple-to-do-a-multiple-sequence-alignment">2. Use align_multiple to do a multiple sequence alignment</h2>
 <p>Biotite has a function called <a href="https://www.biotite-python.org/latest/tutorial/sequence/align_multiple.html">align_multiple</a> which does a multiple sequence alignment.</p>
 <p>We can use this with our protein sequences.</p>
-<div id="fff69cfc" class="cell" data-execution_count="3">
+<div id="736b0318" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Use align_multiple function from biotite align</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="co"># This returns four items, alignment, order, guide_tree, distance_matrix</span></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co"># alignment is our aligned sequences </span></span>
@@ -1224,7 +1230,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="reorder-the-alignments-according-to-order" class="level2">
 <h2 class="anchored" data-anchor-id="reorder-the-alignments-according-to-order">3. Reorder the alignments, according to order</h2>
 <p>We can now use the suggested order from <code>align_multiple</code> to reorder our alignment.</p>
-<div id="cdffd563" class="cell" data-execution_count="4">
+<div id="97995070" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Reorder alignment based on guide tree and plot</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Print order to check what it is - an array of positions</span></span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"Order is: </span><span class="sc">{</span>order<span class="sc">}</span><span class="ss">"</span>)</span>
@@ -1251,7 +1257,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="plot-the-alignment-to-visualise-it" class="level2">
 <h2 class="anchored" data-anchor-id="plot-the-alignment-to-visualise-it">3. Plot the alignment to visualise it</h2>
 <p>Now we can use <code>matplotlib</code> to take our alignment and plot it. There is a special biotite function for this.</p>
-<div id="52ea22ad" class="cell" data-execution_count="5">
+<div id="fa572256" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Create a matplotlib figure</span></span>

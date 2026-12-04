@@ -931,6 +931,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../worksheets/biotite_install.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Install biotite</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../worksheets/biotite_entrez.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Biotite Fetch Genbank from Accession</span></a>
   </div>
@@ -1075,7 +1081,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="searching-and-fetching-records-from-ncbi" class="level2">
 <h2 class="anchored" data-anchor-id="searching-and-fetching-records-from-ncbi">1. Searching and Fetching Records from NCBI</h2>
 <p>First, we define our search query for <em>Carnivora</em> and <em>MC1R</em>, search the nucleotide database, and fetch the first 30 records in bulk using <code>entrez.fetch_single_file()</code>.</p>
-<div id="f0789058" class="cell" data-execution_count="1">
+<div id="ba02bc72" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">#&nbsp;Import biotite modules</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> biotite.database.entrez <span class="im">as</span> entrez</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> biotite.sequence <span class="im">as</span> seq</span>
@@ -1128,7 +1134,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>Loop through all of the annotated features and check for our gene of interest</li>
 <li>Extract the DNA and translate it to a protein</li>
 </ol>
-<div id="1b5fea6d" class="cell" data-execution_count="2">
+<div id="d74fb785" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co">#&nbsp;Make an empty dictionary to store each protein sequence</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>gene_sequences <span class="op">=</span> {}</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1219,7 +1225,7 @@ Found MC1R: Feature("CDS", [Location(1, 2880, strand=Location.Strand.FORWARD, de
 <section id="check-how-many-protein-sequences-we-have" class="level2">
 <h2 class="anchored" data-anchor-id="check-how-many-protein-sequences-we-have">3. Check how many protein sequences we have</h2>
 <p>Now is a good point to check we have protein sequences - if not there may be an issue with our search terms.</p>
-<div id="17d68521" class="cell" data-execution_count="3">
+<div id="30d93bef" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Print the total length of the gene sequences</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"We have </span><span class="sc">{</span><span class="bu">len</span>(gene_sequences)<span class="sc">}</span><span class="ss"> genes"</span>)</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>

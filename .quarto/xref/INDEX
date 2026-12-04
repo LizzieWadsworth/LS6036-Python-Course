@@ -254,5 +254,8 @@
   },
   "worksheets/biotite_sequence_profile.qmd": {
     "biotite_sequence_profile.html": "a2b72e17"
+  },
+  "worksheets/biotite_install.qmd": {
+    "biotite_install.html": "19682e31"
   }
 }
